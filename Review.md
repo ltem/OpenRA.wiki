@@ -1,16 +1,21 @@
-![openra-review](http://imgur.com/a/JXZC5)
-![openra-contributing](https://cloud.githubusercontent.com/assets/20945684/24369544/9f11431e-1324-11e7-9df1-0683f4b1ba40.png)
+![openra-review](https://cloud.githubusercontent.com/assets/20945684/24369544/9f11431e-1324-11e7-9df1-0683f4b1ba40.png)
 
-A guide for how to review pull requests (PRs) from OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
+A guide how to review pull requests (PRs) from OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
 >>**FINDME**<<
 ======================================
 
 
-**TODO** :construction_worker: 
-- "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
-- A better explanation of pull request tags?
-- Move images onto OpenRA's wiki (off imgur)
+**TODO** :construction_worker:
+- Code reviewing; short explanation for, comment changes, request changes can only be done online but if you want to test something offline, playtesting it, create test scenarios, then you have to download the PR
+- Prerequisite - What is needed? Github account? Git?
+- Explain the general part of the commands 
+    - git checkout (-> make optional changes) -> make all (if something needs to be recompiled, for example if you changed C#-files) -> run game, do your tests
+    - git checkout -- PATH-TO-YOUR-CHANGED-FILES
+    - git checkout bleed to get back
+- 
+
+
 
 ## **What you need**
 - A GitHub account (this website!)
