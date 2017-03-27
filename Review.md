@@ -2,20 +2,42 @@
 
 A guide how to review pull requests (PRs) from OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
->>**FINDME**<<
-======================================
+
 
 
 **TODO** :construction_worker:
 - Code reviewing; short explanation for, comment changes, request changes can only be done online but if you want to test something offline, playtesting it, create test scenarios, then you have to download the PR
 - Prerequisite - What is needed? Github account? Git?
+- Refer to Contributing for additional information
 - Explain the general part of the commands 
-    - git checkout (-> make optional changes) -> make all (if something needs to be recompiled, for example if you changed C#-files) -> run game, do your tests
-    - git checkout -- PATH-TO-YOUR-CHANGED-FILES
-    - git checkout bleed to get back
-- 
+    - git checkout (-> make optional changes) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
+    - If you have found some issues, 
+    - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes
+    - git checkout bleed to get back -> make all for 
+- It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), https://gist.github.com/piscisaureus/3342247
+    - /.git/config looks something like that, below it can be several lines for the branches, which you possible have created
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = http://github.com/$YOU/OpenRA.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	pushurl = git@github.com:$YOU/OpenRA.git
+[branch "bleed"]
+	remote = origin
+	merge = refs/heads/bleed
+[remote "upstream"]
+	url = http://github.com/OpenRA/OpenRA.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*
+	fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
 
+```
 
+- What is a issue; When is it PR relevant (else create an other Issue-Report) 
+==============**FINDME**========================
 
 ## **What you need**
 - A GitHub account (this website!)
