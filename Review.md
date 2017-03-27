@@ -12,16 +12,15 @@ A guide how to review pull requests (PRs) from OpenRA if you aren't familiar wit
         - comment changes
         - request changes
         - give examples
-- but if you want to test something offline, playtesting it, create test scenarios, then you have to download/checkout the PR
-- Prerequisite - What is needed? Github account? Git?
-- Refer to Contributing, which is also a prerequisite if you are a novice
+    - but if you want to test something offline, playtesting it, create test scenarios, then you have to download/checkout the PR
+- Prerequisite - What is needed? Github account? Git?; Refer to Contributing, which is also a prerequisite if you are a novice
 - Explain the general part of the commands 
     - git checkout (-> make optional changes, create test cases) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
         - If everything is fine -> approve the changes
         - If you have found some issues -> report online
-    - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes
+    - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes, else you cannot go back to bleed
     - git checkout bleed to get back -> make all for 
-- It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), https://gist.github.com/piscisaureus/3342247
+- It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), Source: https://gist.github.com/piscisaureus/3342247
     - /.git/config looks something like that, below it can be several lines for the branches, which you possible have created
 ```
 [core]
@@ -42,7 +41,10 @@ A guide how to review pull requests (PRs) from OpenRA if you aren't familiar wit
 	fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
 ```
 
-- What is a issue; When is it PR relevant (else create an other Issue-Report) 
+- Expert Skills - Push to Pull Request
+    - Maybe not wanted
+    - HOW TO?
+
 ==============**FINDME**========================
 
 ## **What you need**
