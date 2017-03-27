@@ -1,4 +1,4 @@
-![openra-contributing](http://i.imgur.com/JDv0prX.png)
+![openra-contributing](http://imgur.com/a/JXZC5)
 
 A guide for how to review pull requests (PRs) from OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
