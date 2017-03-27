@@ -1,28 +1,38 @@
 ![openra-review](https://cloud.githubusercontent.com/assets/20945684/24369544/9f11431e-1324-11e7-9df1-0683f4b1ba40.png)
 
-A guide how to review pull requests (PRs) from OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
-
-
-
+A guide how to review pull requests (PRs) from OpenRA.
 
 **TODO** :construction_worker:
-- Why reviews need to be done, what is the goal, what is in scope of the PR (needs a follow up PR something else) 
-- Code reviewing; short explanation for
-    - actual feedback only online possible 
+- Prerequisite - What is needed? Github account? Git? Source-Code? Refer to Contributing for setting up the basics, which is also exptected for the following commands
+- Why reviews need to be done, what is the goal, what is in scope of the PR (not everthing can be changed in one PR, needs a follow up PR or something else)
+!!!CONSTRUCTIVE CRITIC!!! 
+- Code reviewing:
+    - giving actual feedback only online possible 
         - comment changes
-        - request changes
+        - mark lines
         - give examples
-    - but if you want to test something offline, playtesting it, create test scenarios, then you have to download/checkout the PR
-- Prerequisite - What is needed? Github account? Git?; Refer to Contributing, which is also a prerequisite if you are a novice
-- Explain the general part of the commands 
+    - if you want to review a PR offline, playtesting it, create test scenarios, then you have to download/checkout the PR
+- How to do this via commandline (same for all operating systems) 
     - git checkout (-> make optional changes, create test cases) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
+	```zsh
+	git checkout ???
+	make all
+	./launch-game.sh
+	```
+    
         - If everything is fine -> approve the changes
         - If you have found some issues -> report online
     - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes, else you cannot go back to bleed
+    e.g. you modified a yaml-file
+    ```zsh
+    git checkout -- /mods/ra/rules/vehicle.yaml
+	```
+    
     - git checkout bleed to get back -> make all for 
 - It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), Source: https://gist.github.com/piscisaureus/3342247
     - /.git/config looks something like that, below it can be several lines for the branches, which you possible have created
-```
+
+```zsh
 [core]
 	repositoryformatversion = 0
 	filemode = true
@@ -41,7 +51,18 @@ A guide how to review pull requests (PRs) from OpenRA if you aren't familiar wit
 	fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
 ```
 
-- Expert Skills - Push to Pull Request
+- Advanced Skills - Checkout PRs with Dependencies
+- If there is a PR which depends on an other one and you want to test it you have to
+http://stackoverflow.com/questions/5410742/how-can-two-branches-be-combined-into-a-single-branch-based-on-the-date-of-each#5412356
+```zsh
+git branch branchAB branchA
+git checkout branchB
+git merge branchA
+git rebase --onto A1^ B1^ branchAB
+```
+
+
+- Very advanced Skills - Push to Pull Request
     - Maybe not wanted
     - HOW TO?
 
