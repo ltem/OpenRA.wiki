@@ -2,7 +2,7 @@ A guide how to review pull requests (PRs) for/from OpenRA.
 
 **TODO** :construction_worker:
 - Prerequisite - What is needed? Github account? Git? Source-Code? Refer to Contributing for setting up the basics, which is also exptected for the following commands
-- Why reviews need to be done, what is the goal, what is in scope of the PR (not everything can be changed in one PR, needs a follow up PR or something else)
+- Why reviews need to be done, what is the goal (modding focus), what is in scope of the PR (not everything can be changed/reviewed (too big) in one PR, needs a follow up PR or something else)
 !!!CONSTRUCTIVE CRITIC!!! 
 - Code reviewing:
     - giving actual feedback only online possible 
