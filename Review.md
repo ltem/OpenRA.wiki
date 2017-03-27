@@ -1,6 +1,4 @@
-![openra-review](https://cloud.githubusercontent.com/assets/20945684/24369544/9f11431e-1324-11e7-9df1-0683f4b1ba40.png)
-
-A guide how to review pull requests (PRs) from OpenRA.
+A guide how to review pull requests (PRs) for/from OpenRA.
 
 **TODO** :construction_worker:
 - Prerequisite - What is needed? Github account? Git? Source-Code? Refer to Contributing for setting up the basics, which is also exptected for the following commands
