@@ -23,6 +23,7 @@ make all
         - If you have found some issues -> report online
     - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes, else you cannot go back to bleed
     e.g. you modified a yaml-file
+
 ```zsh
 git checkout -- /mods/ra/rules/vehicle.yaml
 ```
