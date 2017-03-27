@@ -4,7 +4,7 @@ A guide how to review pull requests (PRs) from OpenRA.
 
 **TODO** :construction_worker:
 - Prerequisite - What is needed? Github account? Git? Source-Code? Refer to Contributing for setting up the basics, which is also exptected for the following commands
-- Why reviews need to be done, what is the goal, what is in scope of the PR (not everthing can be changed in one PR, needs a follow up PR or something else)
+- Why reviews need to be done, what is the goal, what is in scope of the PR (not everything can be changed in one PR, needs a follow up PR or something else)
 !!!CONSTRUCTIVE CRITIC!!! 
 - Code reviewing:
     - giving actual feedback only online possible 
@@ -14,19 +14,20 @@ A guide how to review pull requests (PRs) from OpenRA.
     - if you want to review a PR offline, playtesting it, create test scenarios, then you have to download/checkout the PR
 - How to do this via commandline (same for all operating systems) 
     - git checkout (-> make optional changes, create test cases) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
-	```zsh
-	git checkout ???
-	make all
-	./launch-game.sh
-	```
+```zsh
+git fetch ???
+git checkout ???
+make all
+./launch-game.sh
+```
     
         - If everything is fine -> approve the changes
         - If you have found some issues -> report online
     - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes, else you cannot go back to bleed
     e.g. you modified a yaml-file
-    ```zsh
-    git checkout -- /mods/ra/rules/vehicle.yaml
-	```
+```zsh
+git checkout -- /mods/ra/rules/vehicle.yaml
+```
     
     - git checkout bleed to get back -> make all for 
 - It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), Source: https://gist.github.com/piscisaureus/3342247
