@@ -2,6 +2,10 @@
 
 A guide for how to contribute to OpenRA if you aren't familiar with Git, GitHub, source control, or open source projects.
 
+**FINDME**
+======================================
+
+
 **TODO** :construction_worker: 
 - "make test" might not be descriptive enough (provide a link to Compiling section, which may need improving?)
 - A better explanation of pull request tags?
