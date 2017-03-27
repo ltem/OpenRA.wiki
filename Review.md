@@ -6,12 +6,19 @@ A guide how to review pull requests (PRs) from OpenRA if you aren't familiar wit
 
 
 **TODO** :construction_worker:
-- Code reviewing; short explanation for, comment changes, request changes can only be done online but if you want to test something offline, playtesting it, create test scenarios, then you have to download the PR
+- Why reviews need to be done, what is the goal, what is in scope of the PR (needs a follow up PR something else) 
+- Code reviewing; short explanation for
+    - actual feedback only online possible 
+        - comment changes
+        - request changes
+        - give examples
+- but if you want to test something offline, playtesting it, create test scenarios, then you have to download/checkout the PR
 - Prerequisite - What is needed? Github account? Git?
-- Refer to Contributing for additional information
+- Refer to Contributing, which is also a prerequisite if you are a novice
 - Explain the general part of the commands 
-    - git checkout (-> make optional changes) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
-    - If you have found some issues, 
+    - git checkout (-> make optional changes, create test cases) -> make all (if something needs to be recompiled, for example if C#-files got changed by the PR or you) -> run game, do your tests
+        - If everything is fine -> approve the changes
+        - If you have found some issues -> report online
     - git checkout -- PATH-TO-YOUR-CHANGED-FILES, to revert your changes
     - git checkout bleed to get back -> make all for 
 - It is much easier by setting up `refs` in the git config (location of git config `/OpenRA/.git/config`), https://gist.github.com/piscisaureus/3342247
@@ -33,7 +40,6 @@ A guide how to review pull requests (PRs) from OpenRA if you aren't familiar wit
 	url = http://github.com/OpenRA/OpenRA.git
 	fetch = +refs/heads/*:refs/remotes/upstream/*
 	fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
-
 ```
 
 - What is a issue; When is it PR relevant (else create an other Issue-Report) 
