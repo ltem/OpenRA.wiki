@@ -1,2 +1,2 @@
 [[Home]]
-- [[Test 1]]
+- [[Test 1]] :male_detective::female_detective:
