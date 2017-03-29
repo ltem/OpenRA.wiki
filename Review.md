@@ -67,6 +67,28 @@ git rebase --onto A1^ B1^ branchAB
     - Maybe not wanted
     - HOW TO?
 
+FROM GITLAB
+```zsh
+ Step 1. Fetch and check out the branch for this merge request
+
+git fetch upstream
+git checkout -b pr-branch upstream/pr-branch
+
+Step 2. Review the changes locally
+
+# Step 3. Merge the branch and fix any conflicts that come up
+
+# git checkout master
+# git merge --no-ff pr-branch
+ 
+# Step 4. Push the result of the merge to GitLab
+
+# git push origin master
+
+Tip: You can also checkout merge requests locally by following these guidelines. 
+```
+
+
 ==============**FINDME**========================
 
 ## **What you need**
