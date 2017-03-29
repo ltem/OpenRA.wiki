@@ -87,7 +87,7 @@ Step 2. Review the changes locally
 
 Tip: You can also checkout merge requests locally by following these guidelines. 
 ```
-
+https://gitlab.com/help/user/project/merge_requests/index.md
 
 ==============**FINDME**========================
 
